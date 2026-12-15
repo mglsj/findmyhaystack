@@ -115082,7 +115082,7 @@ k=A.dh(!1,h,h,h,!0,h,h,h,!0,h,h,h,h,h,h,m||!o?h:g.gaPd(),!1,h,h,h,h,B.amk,h,B.am
 j=f.r
 if(j)o=B.pd
 else o=B.cZ
-return A.hT(e,A.jO(A.a([new A.dJ(h,"The app tells you when you move away from a tag that was with you. This takes about two to four minutes, because bags and walls can cover the signal for a moment. Switch it on for each tag on its edit page. This function is still experimental.",d,h),new A.dJ("No notification at these places","Tags may stay behind here, for example at home or at work.",s,h),new A.dJ("Allowed by Android","Some manufacturers stop apps in the background to save power. If notifications do not come, take the app out of the battery optimization.",A.a([r,p,n,k,A.dh(!1,h,h,h,!0,h,h,h,!0,h,h,h,h,h,h,j?h:g.gaNy(),!1,h,h,h,h,B.an_,h,B.amj,o,h)],q),h),A.cI(h,32+A.b8(a,B.b2,t.l).w.r.d,h)],q),h,h,h,h,h,B.a1,!1),!1,h,h)},
+return A.hT(e,A.jO(A.a([new A.dJ(h,"The app tells you when you move away from a tag that was with you. This takes about two to four minutes, because bags and walls can cover the signal for a moment. Switch it on for each tag on its edit page.",d,h),new A.dJ("No notification at these places","Tags may stay behind here, for example at home or at work.",s,h),new A.dJ("Allowed by Android","Some manufacturers stop apps in the background to save power. If notifications do not come, take the app out of the battery optimization.",A.a([r,p,n,k,A.dh(!1,h,h,h,!0,h,h,h,!0,h,h,h,h,h,h,j?h:g.gaNy(),!1,h,h,h,h,B.an_,h,B.amj,o,h)],q),h),A.cI(h,32+A.b8(a,B.b2,t.l).w.r.d,h)],q),h,h,h,h,h,B.a1,!1),!1,h,h)},
 Nx(a,b,c,d){var s,r=null,q=A.aY(a,r,r,r,r,r,r),p=A.aY(b,r,r,r,r,r,r)
 if(c)s=B.pd
 else s=B.WP
